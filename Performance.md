@@ -1,3 +1,3 @@
--Added map image caching
--reduced the entire load on system by about 10-15%
--not dependent on pygame ce anymore
+-Added map image caching  
+-reduced the entire load on system by about 10-15%  
+-not dependent on pygame ce anymore  
